@@ -2,7 +2,7 @@
 
 ClipDock is a desktop app for finding and saving video and music, with source-quality checks and optional Spotify library integration. See [Source and rebuild](#source-and-rebuild) for build instructions.
 
-This targets Intel/AMD 64-bit PCs running Windows 10 22H2 or Windows 11. It is a Windows application package, not the previous Mac `.app`. It is **unsigned and has not been executed on a Windows machine**. The shared interface and engine were tested on macOS with the existing Mac media tools; the actual Windows executables were checked statically. Treat this as a preview until the Windows checks are run. Keep SmartScreen and antivirus protections enabled.
+This preview targets Intel/AMD 64-bit PCs running Windows 10 22H2 or Windows 11. **The ClipDock 6.1 portable build was tested successfully on a Windows PC.** The build is unsigned. Keep SmartScreen and antivirus protections enabled.
 
 ## Installing and updating
 
@@ -42,7 +42,7 @@ Before downloading, the app checks selected source resolution, frame rate, codec
 
 MP3 and other lossy conversions are intentional exports. Higher bitrate and lossless conversion cannot restore detail removed by YouTube. Original source means the streams available to the downloader, not the camera master. MKV/modern codecs may need a compatible player.
 
-In the earlier 3.0 Mac-hosted port test, the real search → select → download → verify → Library flow completed. Encoded video and audio packet hashes match the earlier preservation baseline for the same public test source. Four local cover-art tests also preserved encoded audio hashes. These are useful shared-engine checks, not a claim that the Windows binaries were run. See VALIDATION.md for current checks and the earlier 3.0 baseline.
+In the earlier 3.0 Mac-hosted port test, the real search → select → download → verify → Library flow completed. Encoded video and audio packet hashes match the earlier preservation baseline for the same public test source. Four local cover-art tests also preserved encoded audio hashes.
 
 ## State and controls
 
